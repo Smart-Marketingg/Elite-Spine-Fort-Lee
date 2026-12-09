@@ -20,7 +20,7 @@ window.REDIRECT_MAP = {
   "/graston-technique": "/graston-technique-fort-lee-nj",
   "/massage-therapy": "/massage-therapy-fort-lee-nj",
   "/therapeutic-taping": "/conditions-services#services",
-  "/occupational-therapy": "/conditions-services#services",
+  "/occupational-therapy": "/hand-therapy-fort-lee-nj",
 
   "/dry-needling": "/dry-needling-fort-lee-nj",
 
