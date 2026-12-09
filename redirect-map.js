@@ -9,18 +9,20 @@ window.REDIRECT_MAP = {
 
   // Services & individual treatment pages → services section
   "/services": "/conditions-services#services",
-  "/physical-therapy": "/conditions-services#services",
-  "/chiropractic-care": "/conditions-services#services",
-  "/extracorporeal-shockwave-therapy": "/conditions-services#services",
-  "/active-release-technique-art": "/conditions-services#services",
-  "/copy-of-pre-post-operation": "/conditions-services#services",   // Dry Needling
-  "/pre-post-operation": "/conditions-services#services",
+  "/physical-therapy": "/physical-therapy-fort-lee-nj",
+  "/chiropractic-care": "/chiropractic-care-fort-lee-nj",
+  "/extracorporeal-shockwave-therapy": "/shockwave-therapy-fort-lee-nj",
+  "/active-release-technique-art": "/active-release-technique-fort-lee-nj",
+  "/copy-of-pre-post-operation": "/dry-needling-fort-lee-nj",   // Dry Needling
+  "/pre-post-operation": "/pre-post-op-rehab-fort-lee-nj",
   "/pre-post-natal-care": "/conditions-services#services",
-  "/deep-tissue-laser-therapy": "/conditions-services#services",
-  "/graston-technique": "/conditions-services#services",
-  "/massage-therapy": "/conditions-services#services",
+  "/deep-tissue-laser-therapy": "/deep-tissue-laser-therapy-fort-lee-nj",
+  "/graston-technique": "/graston-technique-fort-lee-nj",
+  "/massage-therapy": "/massage-therapy-fort-lee-nj",
   "/therapeutic-taping": "/conditions-services#services",
   "/occupational-therapy": "/conditions-services#services",
+
+  "/dry-needling": "/dry-needling-fort-lee-nj",
 
   // About / team
   "/about-us": "/#about",
@@ -34,5 +36,6 @@ window.REDIRECT_MAP = {
 
   // Insurance & blog
   "/insurance": "/insurance",
+  "/insurance-1": "/insurance",
   "/blog": "/blog"
 };
