@@ -268,6 +268,8 @@
     if (!h3) return;
     var name = h3.textContent.trim();
     if (!CONDITIONS[name]) return;
+    // A card that links to its own page navigates there; only "#" cards open the modal.
+    if ((card.getAttribute("href") || "#").charAt(0) !== "#") return;
     card.addEventListener("click", function (e) { e.preventDefault(); openByName(name); });
   });
 
@@ -277,6 +279,8 @@
     if (!h3) return;
     var name = h3.textContent.trim();
     if (!SERVICE[name]) return; // "View All Services" → keeps its normal link
+    // A card that links to its own page navigates there; only "#" cards open the modal.
+    if ((card.getAttribute("href") || "#").charAt(0) !== "#") return;
     card.addEventListener("click", function (e) { e.preventDefault(); openByName(name); });
   });
 
