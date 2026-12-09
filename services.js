@@ -10,14 +10,14 @@
   // Therapy → internal services section (fallback href for chips
   // that have no on-page modal). Nothing links to the old site.
   var THERAPY = {
-    "Physical Therapy": SERVICES,
-    "Chiropractic Care": SERVICES,
-    "Shockwave Therapy": SERVICES,
-    "Active Release Technique": SERVICES,
-    "Dry Needling": SERVICES,
-    "Deep Tissue Laser Therapy": SERVICES,
-    "Graston Technique": SERVICES,
-    "Massage Therapy": SERVICES,
+    "Physical Therapy": "/physical-therapy-fort-lee-nj",
+    "Chiropractic Care": "/chiropractic-care-fort-lee-nj",
+    "Shockwave Therapy": "/shockwave-therapy-fort-lee-nj",
+    "Active Release Technique": "/active-release-technique-fort-lee-nj",
+    "Dry Needling": "/dry-needling-fort-lee-nj",
+    "Deep Tissue Laser Therapy": "/deep-tissue-laser-therapy-fort-lee-nj",
+    "Graston Technique": "/graston-technique-fort-lee-nj",
+    "Massage Therapy": "/massage-therapy-fort-lee-nj",
     "Therapeutic Taping": SERVICES
   };
 

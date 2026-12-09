@@ -44,6 +44,37 @@
     "images/logo.svg": "Elite Spine & Sports Care"
    }
   },
+  "active-release-technique-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Active Release Technique in Fort Lee, NJ | Elite Spine",
+   "description": "Hands-on soft-tissue treatment for tight, overworked muscles and the nerves that get caught between them.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/active-release-technique-fort-lee-nj",
+   "og": {
+    "og:title": "Active Release Technique in Fort Lee, NJ | Elite Spine",
+    "og:description": "Hands-on soft-tissue treatment for tight, overworked muscles and the nerves that get caught between them.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "ccad86c8a450"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
   "blog-post.html": {
    "lang": "en",
    "title": "Wellness Advice &amp; Blog — Elite Spine & Sports Care | Fort Lee, NJ",
@@ -105,6 +136,37 @@
     "images/physical-therapy.avif": "Physical therapy session"
    }
   },
+  "chiropractic-care-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Chiropractic Care in Fort Lee, NJ | Elite Spine",
+   "description": "Hands-on spinal and joint care from Dr. John Mathai, DC, for backs and necks that are stiff, sore or stuck.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/chiropractic-care-fort-lee-nj",
+   "og": {
+    "og:title": "Chiropractic Care in Fort Lee, NJ | Elite Spine",
+    "og:description": "Hands-on spinal and joint care from Dr. John Mathai, DC, for backs and necks that are stiff, sore or stuck.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "08775a90ad2d"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
   "conditions-services.html": {
    "lang": "en",
    "title": "Conditions & Treatments in Fort Lee, NJ | Elite Spine",
@@ -123,6 +185,161 @@
     {
      "types": "BreadcrumbList",
      "hash": "b5434b7b7371"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "deep-tissue-laser-therapy-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Deep Tissue Laser Therapy in Fort Lee, NJ | Elite Spine",
+   "description": "Warm, painless light therapy used in our Fort Lee office to calm sore joints and irritated tissue.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/deep-tissue-laser-therapy-fort-lee-nj",
+   "og": {
+    "og:title": "Deep Tissue Laser Therapy in Fort Lee, NJ | Elite Spine",
+    "og:description": "Warm, painless light therapy used in our Fort Lee office to calm sore joints and irritated tissue.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "54d2da9bd088"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "dry-needling-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Dry Needling in Fort Lee, NJ | Elite Spine",
+   "description": "Trigger point treatment with very thin needles to release knotted muscle and ease pain that keeps returning.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/dry-needling-fort-lee-nj",
+   "og": {
+    "og:title": "Dry Needling in Fort Lee, NJ | Elite Spine",
+    "og:description": "Trigger point treatment with very thin needles to release knotted muscle and ease pain that keeps returning.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "e40959843205"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "graston-technique-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Graston Technique in Fort Lee, NJ | Elite Spine",
+   "description": "Instrument-assisted soft-tissue work for scar tissue, tight fascia and tendons that have stayed sore.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/graston-technique-fort-lee-nj",
+   "og": {
+    "og:title": "Graston Technique in Fort Lee, NJ | Elite Spine",
+    "og:description": "Instrument-assisted soft-tissue work for scar tissue, tight fascia and tendons that have stayed sore.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "ba4bdd1b1e7f"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "headache-migraine-treatment-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Headache &amp; Migraine Treatment in Fort Lee, NJ | Elite Spine",
+   "description": "Hands-on care in Fort Lee for headaches that start in the neck and for the muscle tension that feeds migraines.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/headache-migraine-treatment-fort-lee-nj",
+   "og": {
+    "og:title": "Headache &amp; Migraine Treatment in Fort Lee, NJ | Elite Spine",
+    "og:description": "Hands-on care in Fort Lee for headaches that start in the neck and for the muscle tension that feeds migraines.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "c4e8b86f34d7"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "herniated-disc-treatment-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Herniated Disc Treatment in Fort Lee, NJ | Elite Spine",
+   "description": "Non-surgical care for bulging and herniated discs in the neck and low back.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/herniated-disc-treatment-fort-lee-nj",
+   "og": {
+    "og:title": "Herniated Disc Treatment in Fort Lee, NJ | Elite Spine",
+    "og:description": "Non-surgical care for bulging and herniated discs in the neck and low back.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "15aab3d6e561"
     }
    ],
    "tags": [
@@ -186,6 +403,316 @@
     {
      "types": "BreadcrumbList",
      "hash": "bf607953aeb6"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "knee-pain-treatment-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Knee Pain Treatment in Fort Lee, NJ | Elite Spine",
+   "description": "Stronger, steadier knees for stairs, sport and everyday life, with or without surgery.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/knee-pain-treatment-fort-lee-nj",
+   "og": {
+    "og:title": "Knee Pain Treatment in Fort Lee, NJ | Elite Spine",
+    "og:description": "Stronger, steadier knees for stairs, sport and everyday life, with or without surgery.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "e729edd64681"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "lower-back-pain-treatment-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Lower Back Pain Treatment in Fort Lee, NJ | Elite Spine",
+   "description": "Find out what is driving your back pain and get a plan to fix it, without guessing and without bed rest.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/lower-back-pain-treatment-fort-lee-nj",
+   "og": {
+    "og:title": "Lower Back Pain Treatment in Fort Lee, NJ | Elite Spine",
+    "og:description": "Find out what is driving your back pain and get a plan to fix it, without guessing and without bed rest.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "60b2cb70e720"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "massage-therapy-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Massage Therapy in Fort Lee, NJ | Elite Spine",
+   "description": "Therapeutic massage in a clinical setting, focused on the muscles that are holding your recovery back.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/massage-therapy-fort-lee-nj",
+   "og": {
+    "og:title": "Massage Therapy in Fort Lee, NJ | Elite Spine",
+    "og:description": "Therapeutic massage in a clinical setting, focused on the muscles that are holding your recovery back.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "b12f42160516"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "neck-pain-treatment-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Neck Pain Treatment in Fort Lee, NJ | Elite Spine",
+   "description": "Care for stiff, aching necks in Fort Lee, from desk strain and bad sleep to whiplash after a collision.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/neck-pain-treatment-fort-lee-nj",
+   "og": {
+    "og:title": "Neck Pain Treatment in Fort Lee, NJ | Elite Spine",
+    "og:description": "Care for stiff, aching necks in Fort Lee, from desk strain and bad sleep to whiplash after a collision.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "c23bde4931cb"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "physical-therapy-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Physical Therapy in Fort Lee, NJ | Elite Spine",
+   "description": "One-on-one rehab on Parker Avenue for pain, injuries and surgery recovery, built around what you need to get back to.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/physical-therapy-fort-lee-nj",
+   "og": {
+    "og:title": "Physical Therapy in Fort Lee, NJ | Elite Spine",
+    "og:description": "One-on-one rehab on Parker Avenue for pain, injuries and surgery recovery, built around what you need to get back to.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "223002d5d2af"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "pre-post-op-rehab-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Pre &amp; Post-Surgery Rehab in Fort Lee, NJ | Elite Spine",
+   "description": "Physical therapy before and after orthopedic surgery, coordinated with your surgeon and paced to your recovery.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/pre-post-op-rehab-fort-lee-nj",
+   "og": {
+    "og:title": "Pre &amp; Post-Surgery Rehab in Fort Lee, NJ | Elite Spine",
+    "og:description": "Physical therapy before and after orthopedic surgery, coordinated with your surgeon and paced to your recovery.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "18d7b0bf6689"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "sciatica-treatment-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Sciatica Treatment in Fort Lee, NJ | Elite Spine",
+   "description": "Relief for leg pain, numbness and tingling that starts in the low back or hip and travels down.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/sciatica-treatment-fort-lee-nj",
+   "og": {
+    "og:title": "Sciatica Treatment in Fort Lee, NJ | Elite Spine",
+    "og:description": "Relief for leg pain, numbness and tingling that starts in the low back or hip and travels down.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "1c6168cf2b5c"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "shockwave-therapy-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Shockwave Therapy in Fort Lee, NJ | Elite Spine",
+   "description": "A non-invasive option in Fort Lee for tendon and heel pain that rest, stretching and time have not fixed.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/shockwave-therapy-fort-lee-nj",
+   "og": {
+    "og:title": "Shockwave Therapy in Fort Lee, NJ | Elite Spine",
+    "og:description": "A non-invasive option in Fort Lee for tendon and heel pain that rest, stretching and time have not fixed.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "f49c3c93b01e"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "shoulder-pain-treatment-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Shoulder Pain Treatment in Fort Lee, NJ | Elite Spine",
+   "description": "Treatment for shoulders that pinch, ache at night or will not lift the way they used to.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/shoulder-pain-treatment-fort-lee-nj",
+   "og": {
+    "og:title": "Shoulder Pain Treatment in Fort Lee, NJ | Elite Spine",
+    "og:description": "Treatment for shoulders that pinch, ache at night or will not lift the way they used to.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "4ed3dab8b955"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "sports-injury-treatment-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Sports Injury Treatment in Fort Lee, NJ | Elite Spine",
+   "description": "Rehab for athletes of every age in Fort Lee, with a plan that ends back on the field, court or trail.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/sports-injury-treatment-fort-lee-nj",
+   "og": {
+    "og:title": "Sports Injury Treatment in Fort Lee, NJ | Elite Spine",
+    "og:description": "Rehab for athletes of every age in Fort Lee, with a plan that ends back on the field, court or trail.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "b8267b7ceebc"
     }
    ],
    "tags": [
@@ -278,18 +805,20 @@
   "/thankyou /thank-you 301",
   "/thank-you.html /thank-you 301",
   "/services /conditions-services#services 301",
-  "/physical-therapy /conditions-services#services 301",
-  "/chiropractic-care /conditions-services#services 301",
-  "/extracorporeal-shockwave-therapy /conditions-services#services 301",
-  "/active-release-technique-art /conditions-services#services 301",
-  "/copy-of-pre-post-operation /conditions-services#services 301",
-  "/pre-post-operation /conditions-services#services 301",
+  "/physical-therapy /physical-therapy-fort-lee-nj 301",
+  "/chiropractic-care /chiropractic-care-fort-lee-nj 301",
+  "/extracorporeal-shockwave-therapy /shockwave-therapy-fort-lee-nj 301",
+  "/active-release-technique-art /active-release-technique-fort-lee-nj 301",
+  "/copy-of-pre-post-operation /dry-needling-fort-lee-nj 301",
+  "/pre-post-operation /pre-post-op-rehab-fort-lee-nj 301",
   "/pre-post-natal-care /conditions-services#services 301",
-  "/deep-tissue-laser-therapy /conditions-services#services 301",
-  "/graston-technique /conditions-services#services 301",
-  "/massage-therapy /conditions-services#services 301",
+  "/deep-tissue-laser-therapy /deep-tissue-laser-therapy-fort-lee-nj 301",
+  "/graston-technique /graston-technique-fort-lee-nj 301",
+  "/massage-therapy /massage-therapy-fort-lee-nj 301",
   "/therapeutic-taping /conditions-services#services 301",
   "/occupational-therapy /conditions-services#services 301",
+  "/dry-needling /dry-needling-fort-lee-nj 301",
+  "/insurance-1 /insurance 301",
   "/about-us /#about 301",
   "/our-team /team 301",
   "/our-session /#resources 301",
@@ -320,9 +849,26 @@
  ],
  "sitemap": [
   "https://www.elitespine-nj.com/",
+  "https://www.elitespine-nj.com/active-release-technique-fort-lee-nj",
   "https://www.elitespine-nj.com/blog",
+  "https://www.elitespine-nj.com/chiropractic-care-fort-lee-nj",
   "https://www.elitespine-nj.com/conditions-services",
+  "https://www.elitespine-nj.com/deep-tissue-laser-therapy-fort-lee-nj",
+  "https://www.elitespine-nj.com/dry-needling-fort-lee-nj",
+  "https://www.elitespine-nj.com/graston-technique-fort-lee-nj",
+  "https://www.elitespine-nj.com/headache-migraine-treatment-fort-lee-nj",
+  "https://www.elitespine-nj.com/herniated-disc-treatment-fort-lee-nj",
   "https://www.elitespine-nj.com/insurance",
+  "https://www.elitespine-nj.com/knee-pain-treatment-fort-lee-nj",
+  "https://www.elitespine-nj.com/lower-back-pain-treatment-fort-lee-nj",
+  "https://www.elitespine-nj.com/massage-therapy-fort-lee-nj",
+  "https://www.elitespine-nj.com/neck-pain-treatment-fort-lee-nj",
+  "https://www.elitespine-nj.com/physical-therapy-fort-lee-nj",
+  "https://www.elitespine-nj.com/pre-post-op-rehab-fort-lee-nj",
+  "https://www.elitespine-nj.com/sciatica-treatment-fort-lee-nj",
+  "https://www.elitespine-nj.com/shockwave-therapy-fort-lee-nj",
+  "https://www.elitespine-nj.com/shoulder-pain-treatment-fort-lee-nj",
+  "https://www.elitespine-nj.com/sports-injury-treatment-fort-lee-nj",
   "https://www.elitespine-nj.com/team"
  ]
 }
