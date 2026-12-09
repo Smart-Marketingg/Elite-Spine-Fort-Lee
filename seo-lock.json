@@ -291,6 +291,37 @@
     "images/logo.svg": "Elite Spine & Sports Care"
    }
   },
+  "hand-therapy-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Hand Therapy in Fort Lee, NJ | Elite Spine",
+   "description": "Rehab for the hand, wrist and elbow after injury, surgery or months of repetitive strain.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/hand-therapy-fort-lee-nj",
+   "og": {
+    "og:title": "Hand Therapy in Fort Lee, NJ | Elite Spine",
+    "og:description": "Rehab for the hand, wrist and elbow after injury, surgery or months of repetitive strain.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "dcd9bcd53f89"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
   "headache-migraine-treatment-fort-lee-nj.html": {
    "lang": "en",
    "title": "Headache &amp; Migraine Treatment in Fort Lee, NJ | Elite Spine",
@@ -540,6 +571,68 @@
     "images/logo.svg": "Elite Spine & Sports Care"
    }
   },
+  "pelvic-floor-therapy-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Pelvic Floor Therapy in Fort Lee, NJ | Elite Spine",
+   "description": "Private, one-on-one physical therapy for bladder leaks, pelvic pain and recovery during and after pregnancy.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/pelvic-floor-therapy-fort-lee-nj",
+   "og": {
+    "og:title": "Pelvic Floor Therapy in Fort Lee, NJ | Elite Spine",
+    "og:description": "Private, one-on-one physical therapy for bladder leaks, pelvic pain and recovery during and after pregnancy.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "461d75271618"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "peptide-therapy-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Peptide Therapy in Fort Lee, NJ | Elite Spine",
+   "description": "Medically supervised peptide programs, prescribed only after an evaluation and reviewed with follow-up.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/peptide-therapy-fort-lee-nj",
+   "og": {
+    "og:title": "Peptide Therapy in Fort Lee, NJ | Elite Spine",
+    "og:description": "Medically supervised peptide programs, prescribed only after an evaluation and reviewed with follow-up.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "3c37d4e49dd0"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
   "physical-therapy-fort-lee-nj.html": {
    "lang": "en",
    "title": "Physical Therapy in Fort Lee, NJ | Elite Spine",
@@ -761,6 +854,37 @@
     "images/logo.svg": "Elite Spine & Sports Care"
    }
   },
+  "testosterone-replacement-therapy-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Testosterone Replacement Therapy in Fort Lee, NJ | Elite Spine",
+   "description": "Lab-guided evaluation and medically supervised treatment for adults with confirmed low testosterone.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/testosterone-replacement-therapy-fort-lee-nj",
+   "og": {
+    "og:title": "Testosterone Replacement Therapy in Fort Lee, NJ | Elite Spine",
+    "og:description": "Lab-guided evaluation and medically supervised treatment for adults with confirmed low testosterone.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "35eaad389930"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
   "thank-you.html": {
    "lang": "en",
    "title": "Thank You — Elite Spine & Sports Care | Fort Lee, NJ",
@@ -776,6 +900,68 @@
     "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
    },
    "schema": [],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "vein-screening-procedures-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Vein Screening &amp; Procedures in Fort Lee, NJ | Elite Spine",
+   "description": "Evaluation and in-office treatment options for varicose veins, spider veins and heavy, swollen legs.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/vein-screening-procedures-fort-lee-nj",
+   "og": {
+    "og:title": "Vein Screening &amp; Procedures in Fort Lee, NJ | Elite Spine",
+    "og:description": "Evaluation and in-office treatment options for varicose veins, spider veins and heavy, swollen legs.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "08eec6beca1e"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
+  "vestibular-therapy-fort-lee-nj.html": {
+   "lang": "en",
+   "title": "Vestibular Therapy in Fort Lee, NJ | Elite Spine",
+   "description": "Exercise-based treatment for dizziness, vertigo and unsteadiness that comes from the inner ear.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/vestibular-therapy-fort-lee-nj",
+   "og": {
+    "og:title": "Vestibular Therapy in Fort Lee, NJ | Elite Spine",
+    "og:description": "Exercise-based treatment for dizziness, vertigo and unsteadiness that comes from the inner ear.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "MedicalWebPage+BreadcrumbList+FAQPage+MedicalClinic",
+     "hash": "a5628f6f2cb8"
+    }
+   ],
    "tags": [
     "G-F9D1RQY67T"
    ],
@@ -816,7 +1002,7 @@
   "/graston-technique /graston-technique-fort-lee-nj 301",
   "/massage-therapy /massage-therapy-fort-lee-nj 301",
   "/therapeutic-taping /conditions-services#services 301",
-  "/occupational-therapy /conditions-services#services 301",
+  "/occupational-therapy /hand-therapy-fort-lee-nj 301",
   "/dry-needling /dry-needling-fort-lee-nj 301",
   "/insurance-1 /insurance 301",
   "/about-us /#about 301",
@@ -856,6 +1042,7 @@
   "https://www.elitespine-nj.com/deep-tissue-laser-therapy-fort-lee-nj",
   "https://www.elitespine-nj.com/dry-needling-fort-lee-nj",
   "https://www.elitespine-nj.com/graston-technique-fort-lee-nj",
+  "https://www.elitespine-nj.com/hand-therapy-fort-lee-nj",
   "https://www.elitespine-nj.com/headache-migraine-treatment-fort-lee-nj",
   "https://www.elitespine-nj.com/herniated-disc-treatment-fort-lee-nj",
   "https://www.elitespine-nj.com/insurance",
@@ -863,12 +1050,17 @@
   "https://www.elitespine-nj.com/lower-back-pain-treatment-fort-lee-nj",
   "https://www.elitespine-nj.com/massage-therapy-fort-lee-nj",
   "https://www.elitespine-nj.com/neck-pain-treatment-fort-lee-nj",
+  "https://www.elitespine-nj.com/pelvic-floor-therapy-fort-lee-nj",
+  "https://www.elitespine-nj.com/peptide-therapy-fort-lee-nj",
   "https://www.elitespine-nj.com/physical-therapy-fort-lee-nj",
   "https://www.elitespine-nj.com/pre-post-op-rehab-fort-lee-nj",
   "https://www.elitespine-nj.com/sciatica-treatment-fort-lee-nj",
   "https://www.elitespine-nj.com/shockwave-therapy-fort-lee-nj",
   "https://www.elitespine-nj.com/shoulder-pain-treatment-fort-lee-nj",
   "https://www.elitespine-nj.com/sports-injury-treatment-fort-lee-nj",
-  "https://www.elitespine-nj.com/team"
+  "https://www.elitespine-nj.com/team",
+  "https://www.elitespine-nj.com/testosterone-replacement-therapy-fort-lee-nj",
+  "https://www.elitespine-nj.com/vein-screening-procedures-fort-lee-nj",
+  "https://www.elitespine-nj.com/vestibular-therapy-fort-lee-nj"
  ]
 }
