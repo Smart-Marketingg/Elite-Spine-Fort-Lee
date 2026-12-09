@@ -540,6 +540,38 @@
     "images/logo.svg": "Elite Spine & Sports Care"
    }
   },
+  "michael-yarish-dpt.html": {
+   "lang": "en",
+   "title": "Michael Yarish, DPT | Physical Therapist in Fort Lee, NJ",
+   "description": "Meet Michael Yarish, DPT, Clinic Director at Elite Spine in Fort Lee, NJ. Doctor of Physical Therapy certified in Graston, dry needling and the McKenzie Method.",
+   "robots": "",
+   "canonical": "https://www.elitespine-nj.com/michael-yarish-dpt",
+   "og": {
+    "og:title": "Michael Yarish, DPT | Physical Therapist in Fort Lee, NJ",
+    "og:description": "Meet Michael Yarish, DPT, Clinic Director at Elite Spine in Fort Lee, NJ. Doctor of Physical Therapy certified in Graston, dry needling and the McKenzie Method.",
+    "og:image": "https://www.elitespine-nj.com/images/og-image.jpg"
+   },
+   "verify": {
+    "google-site-verification": "8lYpyjeTP9PN6SSEVPgpGxMnnZLZaZc24PoN8dbayUo"
+   },
+   "schema": [
+    {
+     "types": "ProfilePage+Person+BreadcrumbList+MedicalClinic",
+     "hash": "c8b01ad7540c"
+    }
+   ],
+   "tags": [
+    "G-F9D1RQY67T"
+   ],
+   "markers": [],
+   "preloads": [],
+   "h1": 1,
+   "scripts": [],
+   "alts": {
+    "https://static.wixstatic.com/media/6515c6_5ed27acc026c40bfa11862df5bb06691~mv2.webp/v1/fill/w_700,h_900,al_c,q_85,enc_avif,quality_auto/team.webp": "Michael Yarish, DPT, Clinic Director at Elite Spine in Fort Lee, NJ",
+    "images/logo.svg": "Elite Spine & Sports Care"
+   }
+  },
   "neck-pain-treatment-fort-lee-nj.html": {
    "lang": "en",
    "title": "Neck Pain Treatment in Fort Lee, NJ | Elite Spine",
@@ -1049,6 +1081,7 @@
   "https://www.elitespine-nj.com/knee-pain-treatment-fort-lee-nj",
   "https://www.elitespine-nj.com/lower-back-pain-treatment-fort-lee-nj",
   "https://www.elitespine-nj.com/massage-therapy-fort-lee-nj",
+  "https://www.elitespine-nj.com/michael-yarish-dpt",
   "https://www.elitespine-nj.com/neck-pain-treatment-fort-lee-nj",
   "https://www.elitespine-nj.com/pelvic-floor-therapy-fort-lee-nj",
   "https://www.elitespine-nj.com/peptide-therapy-fort-lee-nj",
