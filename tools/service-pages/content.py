@@ -349,5 +349,10 @@ dict(slug="peptide-therapy"+S, name="Peptide Therapy", kind="treatment", group="
        ("Do I need blood work first?","Usually, yes. Baseline labs help decide whether treatment is suitable and give something to compare against later."),
        ("Is it covered by insurance?","Often not. We give you the costs up front.")],
  local="Consultations are by appointment at our Fort Lee office.",
+ # Katalys tracking link: HealthRX program 1630, traffic source 14051, destination 12448 (Longevity)
+ partner=dict(name="HealthRX", url="https://track.revoffers.com/aff_c?offer_id=1630&aff_id=14051&url_id=12448",
+   title="Prefer to start online?",
+   text="Some peptide and wellness prescriptions are available through HealthRX, a telehealth provider we refer patients to. You complete a medical intake online, a licensed provider reviews it, and if treatment is appropriate it ships to your home.",
+   cta="Get started with HealthRX"),
  related=["testosterone-replacement-therapy","physical-therapy","sports-injury-treatment","massage-therapy"]),
 ]

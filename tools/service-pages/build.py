@@ -99,6 +99,22 @@ def page(p):
           <p>{e(a)}</p>
         </div>
       </details>''' for i, (q, a) in enumerate(p['faqs']))
+    pt = p.get('partner'); partner = ''
+    if pt:
+        partner = f'''<section class="psec psec--light svc-partner" id="online">
+  <div class="psec__inner">
+    <div class="psec__head">
+      <span class="eyebrow eyebrow--dark">Online Option</span>
+      <h2 class="h2 h2--dark">{e(pt['title'])}</h2>
+      <p class="lede lede--dark">{e(pt['text'])}</p>
+      <p class="svc-partner__cta"><a class="btn btn--primary btn--lg" href="{e(pt['url'])}" target="_blank" rel="sponsored nofollow noopener">{e(pt['cta'])}</a></p>
+      <p class="svc-partner__note">{e(pt['name'])} is a separate company. Elite Spine may receive a referral fee if you sign up through this link.</p>
+    </div>
+  </div>
+</section>
+
+'''
+
     rel = []
     for r in p['related']:
         q = BY.get(r + S)
@@ -191,7 +207,7 @@ def page(p):
   </div>
 </section>
 
-<section class="cindex" id="related">
+{partner}<section class="cindex" id="related">
   <div class="cindex__inner">
     <div class="cindex__head">
       <span class="eyebrow eyebrow--dark">Related Care</span>

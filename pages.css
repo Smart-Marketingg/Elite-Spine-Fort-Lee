@@ -335,3 +335,8 @@
 .tbio__role { font-size: 12.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin: 0 0 16px; }
 .tbio p:not(.tbio__role) { color: var(--ink-d1); font-size: 16.5px; line-height: 1.7; margin: 0 0 14px; }
 .tbio p:last-child { margin-bottom: 0; }
+
+/* Partner referral block */
+.svc-partner .psec__head { margin-bottom: 0; }
+.svc-partner__cta { margin: 26px 0 0; }
+.svc-partner__note { margin: 16px auto 0; font-size: 13.5px; color: var(--ink-d1); opacity: .8; max-width: 52ch; }
