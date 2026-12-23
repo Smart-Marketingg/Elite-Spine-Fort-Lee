@@ -334,6 +334,11 @@ dict(slug="testosterone-replacement-therapy"+S, name="Testosterone Replacement T
        ("Are there risks?","Yes. Testosterone therapy is not suitable for everyone and can affect fertility, blood counts and other markers. These are reviewed with you before starting."),
        ("Is treatment covered by insurance?","Coverage varies. We explain costs before you begin.")],
  local="Evaluations are by appointment at our Parker Avenue office in Fort Lee.",
+ # Katalys tracking link: Maximus program 1347, traffic source 14051, destination 10973 (TRT)
+ partner=dict(name="Maximus", url="https://track.revoffers.com/aff_c?offer_id=1347&aff_id=14051&url_id=10973",
+   title="Prefer to start online?",
+   text="Testosterone treatment is also available through Maximus, a men's telehealth provider we refer patients to. You complete a medical intake and lab testing from home, a licensed provider reviews the results, and if treatment is appropriate it ships to you.",
+   cta="Get started with Maximus"),
  related=["peptide-therapy","physical-therapy","massage-therapy","sports-injury-treatment"]),
 
 dict(slug="peptide-therapy"+S, name="Peptide Therapy", kind="treatment", group="confirm", img="clinic-opt.jpg",
@@ -349,10 +354,10 @@ dict(slug="peptide-therapy"+S, name="Peptide Therapy", kind="treatment", group="
        ("Do I need blood work first?","Usually, yes. Baseline labs help decide whether treatment is suitable and give something to compare against later."),
        ("Is it covered by insurance?","Often not. We give you the costs up front.")],
  local="Consultations are by appointment at our Fort Lee office.",
- # Katalys tracking link: HealthRX program 1630, traffic source 14051, destination 12448 (Longevity)
- partner=dict(name="HealthRX", url="https://track.revoffers.com/aff_c?offer_id=1630&aff_id=14051&url_id=12448",
+ # Katalys tracking link: Maximus program 1347, traffic source 14051, destination 11579 (Sermorelin Injections)
+ partner=dict(name="Maximus", url="https://track.revoffers.com/aff_c?offer_id=1347&aff_id=14051&url_id=11579",
    title="Prefer to start online?",
-   text="Some peptide and wellness prescriptions are available through HealthRX, a telehealth provider we refer patients to. You complete a medical intake online, a licensed provider reviews it, and if treatment is appropriate it ships to your home.",
-   cta="Get started with HealthRX"),
+   text="Sermorelin, a prescription growth hormone peptide, is available through Maximus, a men's telehealth provider we refer patients to. You complete a medical intake online, a licensed provider reviews it, and if treatment is appropriate it ships to your home.",
+   cta="Get started with Maximus"),
  related=["testosterone-replacement-therapy","physical-therapy","sports-injury-treatment","massage-therapy"]),
 ]
